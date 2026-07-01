@@ -1,0 +1,52 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# Force HTTPS redirect
+[[redirects]]
+  from = "http://auralith-autoevacuation.netlify.app/*"
+  to = "https://auralith-autoevacuation.netlify.app/:splat"
+  status = 301
+  force = true
+
+# SPA fallback — all routes go to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Block common attack paths
+[[redirects]]
+  from = "/.env"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/.git/*"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/xmlrpc.php"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/phpmyadmin/*"
+  to = "/404"
+  status = 404
+
+[[redirects]]
+  from = "/.well-known/security.txt"
+  to = "/security.txt"
+  status = 200

@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AID-EDSS Emergency Management Design System */
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 213 27% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 27% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 27% 15%;
+
+    --primary: 217 91% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 17% 93%;
+    --secondary-foreground: 213 27% 15%;
+
+    --muted: 210 17% 96%;
+    --muted-foreground: 213 19% 46%;
+
+    --accent: 142 72% 29%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 27% 84%;
+    --input: 213 27% 91%;
+    --ring: 217 91% 35%;
+
+    --radius: 0.75rem;
+    
+    /* Emergency Management Colors */
+    --emergency-critical: 0 84% 60%;
+    --emergency-warning: 38 92% 50%;
+    --emergency-safe: 142 72% 29%;
+    --emergency-info: 217 91% 35%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 35%), hsl(217 91% 45%));
+    --gradient-emergency: linear-gradient(135deg, hsl(0 84% 60%), hsl(0 84% 50%));
+    --gradient-safe: linear-gradient(135deg, hsl(142 72% 29%), hsl(142 72% 39%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(210 20% 98%), hsl(213 27% 96%));
+    
+    /* Shadows */
+    --shadow-emergency: 0 10px 25px -5px hsl(0 84% 60% / 0.25);
+    --shadow-card: 0 4px 6px -1px hsl(213 27% 15% / 0.1);
+    --shadow-elevated: 0 10px 25px -3px hsl(213 27% 15% / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --pulse-emergency: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 213 27% 8%;
+    --foreground: 210 17% 93%;
+
+    --card: 213 27% 12%;
+    --card-foreground: 210 17% 93%;
+
+    --popover: 213 27% 12%;
+    --popover-foreground: 210 17% 93%;
+
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 27% 20%;
+    --secondary-foreground: 210 17% 93%;
+
+    --muted: 213 27% 16%;
+    --muted-foreground: 213 19% 65%;
+
+    --accent: 142 72% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 27% 20%;
+    --input: 213 27% 16%;
+    --ring: 217 91% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  .emergency-gradient {
+    background: var(--gradient-emergency);
+  }
+  
+  .safe-gradient {
+    background: var(--gradient-safe);
+  }
+  
+  .dashboard-gradient {
+    background: var(--gradient-dashboard);
+  }
+  
+  .pulse-emergency {
+    animation: var(--pulse-emergency);
+  }
+  
+  .card-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: .5;
+    }
+  }
+}

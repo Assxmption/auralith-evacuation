@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <title>Auralith — AI-Driven Disaster Evacuation System</title>
+    <meta name="description" content="Real-time disaster evacuation system with dynamic rerouting, offline maps, and rescue coordination. Built for Smart India Hackathon 2025." />
+    <meta name="author" content="Team Auralith (SIH250316)" />
+    <meta name="keywords" content="disaster evacuation, emergency management, offline maps, dynamic rerouting, SIH 2025, rescue coordination" />
+    <meta name="theme-color" content="#1a56db" />
+
+    <meta property="og:title" content="Auralith — AI-Driven Disaster Evacuation System" />
+    <meta property="og:description" content="Real-time disaster evacuation with dynamic rerouting, offline support, and rescue center coordination." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://auralith-autoevacuation.netlify.app/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Auralith — Disaster Evacuation System" />
+    <meta name="twitter:description" content="Dynamic rerouting + offline maps for disaster evacuation. SIH 2025." />
+
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" href="/icons/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    
+    <!-- Preconnect to tile servers for map performance -->
+    <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin />
+    <link rel="preconnect" href="https://router.project-osrm.org" crossorigin />
+  </head>
+
+  <body>
+    <noscript>
+      <div style="padding: 2rem; text-align: center; font-family: sans-serif;">
+        <h1>Auralith Emergency System</h1>
+        <p>JavaScript is required. If you're in an emergency, call <strong>112</strong> (India Emergency) or <strong>108</strong> (Ambulance).</p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
