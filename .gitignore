@@ -35,3 +35,6 @@ Thumbs.db
 
 # Lock files (use npm, not bun)
 bun.lockb
+
+# Local Netlify folder
+.netlify
